@@ -41,4 +41,4 @@ Version 0.1 is a minimal research scaffold, not a security product. It evaluates
 
 ## Author
 
-Esteban Orrego — software engineer transitioning into empirical AI safety and ML systems research.
+Esteban Orrego, full stack developer. https://github.com/eOrrego
